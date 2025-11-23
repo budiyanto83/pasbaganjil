@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>PASBA 2025</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #333;
+    }
+    h2 {
+        background: #2b7cff;
+        color: white;
+        padding: 10px;
+        border-radius: 6px;
+    }
+    .mapel {
+        background: white;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        border-left: 6px solid #2b7cff;
+    }
+    .kelas a {
+        display: block;
+        margin: 4px 0;
+        text-decoration: none;
+        color: #0366d6;
+    }
+    .kelas a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<h1>PASBA 2025 - Link Ujian</h1>
+
+<!-- ======================= SENIN 24 NOVEMBER ======================= -->
+<h2>SENIN, 24 NOVEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>KIMIA</h3>
+    <div class="kelas">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScXy_j5jbDRhsrE3GL2a3c0a3fBSL56IGRVmv2utMEfDfvMew/viewform?usp=dialog" target="_blank">Kelas X</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfzmhy0d9OLrmQSrOukha4y7VdhVVYWA2FOaJYamaDLiTHERw/viewform?usp=dialog" target="_blank">Kelas XI-1</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_Tj_hy-P6nUcypoUTZ5S_lRmahrY88_A18udZHa1NNtT8ig/viewform?usp=sharing" target="_blank">Kelas XI 2-3</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfmvSTtwOy6iMiw3lQ1o3fCGBjhIti_YLyOzFrHzA4DGAqyzg/viewform?usp=sharing" target="_blank">Kelas XII 1-2</a>
+    </div>
+</div>
+
+<div class="mapel">
+    <h3>AKIDAH AKHLAK</h3>
+    <div class="kelas">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhO1LNf4ZnBvmrXK8aGlvC-CGe63PQVIcd1DNLpkkbK3vZQw/viewform?usp=sharing" target="_blank">Kelas X</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScJlVqS5-iu85BmIdGSXcYHYgEJe9FU0YH5t08PamiSxe4Cdg/viewform?usp=dialog" target="_blank">Kelas XI</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJSg_Tpu969K4xK3NtdMU7fSpykCOkvg9UB9PtWUS85jw4Sw/viewform?usp=dialog" target="_blank">Kelas XII</a>
+    </div>
+</div>
+
+<!-- ======================= RABU 26 NOVEMBER ======================= -->
+<h2>RABU, 26 NOVEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>FIKIH</h3>
+    <div class="kelas">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSccvuLIt1pJgBUNgo9ESv8Y2N0LswaBCGPmTMQHSGaaT5_e_g/viewform?usp=sharing" target="_blank">Kelas X</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd1zEY_hPSOd3FisJFKQPBOftcG4_pQSFRtwZ2QyMZI-AqP5g/viewform?usp=dialog" target="_blank">Kelas XI</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeoe5Dvyd2aeIk001Cgnhbvkj1IF1_zjj4Tg6qsal9QXQLeDw/viewform?usp=dialog" target="_blank">Kelas XII</a>
+    </div>
+</div>
+
+<div class="mapel">
+    <h3>BIOLOGI</h3>
+    <div class="kelas">
+        <p>Kelas X: -</p>
+        <p>Kelas XI: -</p>
+        <p>Kelas XII: -</p>
+    </div>
+</div>
+
+<!-- ======================= KAMIS 27 NOVEMBER ======================= -->
+<h2>KAMIS, 27 NOVEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>MATEMATIKA WAJIB</h3>
+    <div class="kelas">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSe49YbhgN8gk3q2rn5WaLkm99zIk4_1I0CeXPkQAwnIFAZ68Q/viewform?usp=dialog">Kelas X</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSejLfIh3gG8wjSzuO12LCp6Qet0Pyp7bye-8uAX_icTyEUskA/viewform?usp=dialog">Kelas XI-1</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScmBHzxireN8zGfa0XABQ7n-sHIGyKqaTIM2rXEMxHV2fj0ZA/viewform?usp=dialog">Kelas XI 2-4</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScyDpF89C7sy8c_N3einyZO9alwpOzrG29lI2kb4tddfe3yiA/viewform?usp=dialog">Kelas XII</a>
+    </div>
+</div>
+
+<div class="mapel">
+    <h3>AL-QUR'AN HADIS</h3>
+    <div class="kelas">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfhNWhCBif4uGgLCG3gs5RaEiYY0sKD_Etonu405vrLCWZbQA/viewform?usp=dialog">Kelas X</a>
+        <p>Kelas XI: -</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScJwoOGD2Jht42ZiTaSD9TqZMzggE5qyQZJDLeIx6XbIcIzzA/viewform?usp=dialog">Kelas XII</a>
+    </div>
+</div>
+
+<!-- ======================= JUMAT 28 ======================= -->
+<h2>JUM'AT, 28 NOVEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>PKN</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>EKONOMI</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<!-- ======================= SABTU 29 ======================= -->
+<h2>SABTU, 29 NOVEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>BAHASA ARAB</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>GEOGRAFI</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<!-- ======================= SENIN 1 DESEMBER ======================= -->
+<h2>SENIN, 1 DESEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>FISIKA</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>SKI</h3>
+    <p>Kelas X: -</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSR9elJp51S157zGYGf3g2TmyMWtdjoL28C6ctIAYL4d9MIg/viewform?usp=dialog">Kelas XI</a>
+    <p>Kelas XII: -</p>
+</div>
+
+<!-- ======================= SELASA 2 DESEMBER ======================= -->
+<h2>SELASA, 2 DESEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>BAHASA INGGRIS WAJIB</h3>
+    <p>Kelas X: -</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeRKBTwPJj9ijtzV4_mDP46XzvS_71ms4MAGTTvlCSuvv3c9Q/viewform?usp=sharing">Kelas XI</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScybXsw-Xsi6iVpyyFjen45Y-4YDquYZhG4pfiR1x7P5PYlAA/viewform?usp=dialog">Kelas XII</a>
+</div>
+
+<div class="mapel">
+    <h3>SEJARAH INDONESIA</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>KODING KA</h3>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdIxpoxOe1zUAAsbi4rsftoFzYPP2X15WUj6yc4BKGsBZiX6w/viewform?usp=dialog">Kelas X</a>
+    <p>Kelas XI, XII: -</p>
+</div>
+
+<!-- ======================= RABU 3 DESEMBER ======================= -->
+<h2>RABU, 3 DESEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>BAHASA INDONESIA</h3>
+    <p>Kelas X: -</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf1CUZsiasOKkGLjOtAs0ejhUJcG3eavecS3gsicVoopsFr6A/viewform?usp=dialog">Kelas XI</a>
+    <p>Kelas XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>SOSIOLOGI</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>INFORMATIKA</h3>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdQgJLUaj1N5NS28G4f4i8uNpnH4QGzvrVgnQ0b-WvazGG67A/viewform?usp=dialog">Kelas X</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScZh5Jr5--WZ9osag47O8fZ-Xj6KD-_sBWvKdRC23V6VXUEvQ/viewform?usp=dialog">Kelas XI-1</a>
+    <p>Kelas XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>MATEMATIKA TINGKAT LANJUT</h3>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdQjsNJNGUpT3zke47e_shfwYE4EVXiLT7sq2-FWIy_ZnffDA/viewform?usp=dialog">Kelas XI 2-3</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdeANnsXF45OHQUlizBSLQeYFSOeqjaqDFF2lQJ3efInoGiZw/viewform?usp=dialog">Kelas XII 1-2</a>
+</div>
+
+<div class="mapel">
+    <h3>BAHASA INGGRIS TINGKAT LANJUT</h3>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSev6QdkaSWx_iX8n4IV91edACuktyabFFlwzKw3d0phFORnyw/viewform?usp=dialog">Kelas XI-4</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc10vMZ_UJLtqRK0xF7Mlxnox_Bs3Ha45V7i9gr1ZmAINqn5w/viewform?usp=sharing">Kelas XII-3</a>
+</div>
+
+<!-- ======================= KAMIS 4 DESEMBER ======================= -->
+<h2>KAMIS, 4 DESEMBER 2025</h2>
+
+<div class="mapel">
+    <h3>SENI BUDAYA</h3>
+    <p>Kelas X, XI, XII: -</p>
+</div>
+
+<div class="mapel">
+    <h3>PJOK</h3>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdeiHI8Z2XUJ5zfOJN8DTCpfIuvdLiGBbbKv_Jx86ngXnR_Ug/viewform?usp=dialog">Kelas X</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScbtmsc0mn1r8f-YvHOB1JmjnYpr423UMV8XVTDMzDNS-ISBQ/viewform?usp=dialog">Kelas XI</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeba-8rBD8Ih1grJqOAB3Zgcg1FGvAn_iCQkmblmn9DTUZNdA/viewform?usp=dialog">Kelas XII</a>
+</div>
+
+</body>
+</html>
